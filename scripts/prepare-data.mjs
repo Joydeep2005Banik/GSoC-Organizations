@@ -825,6 +825,19 @@ const manualRepositories = {
     organizationProfile: 'https://gitlab.dune-project.org/core',
     source: 'manual',
   },
+  'The Apache Software Foundation': {
+    repositories: [
+      {
+        label: 'Official repositories',
+        url: 'https://github.com/apache',
+        host: 'GitHub',
+        verified: true,
+        lastChecked: '2026-12-02',
+      },
+    ],
+    organizationProfile: 'https://github.com/apache',
+    source: 'manual',
+  },
 };
 
 class UnionFind {
