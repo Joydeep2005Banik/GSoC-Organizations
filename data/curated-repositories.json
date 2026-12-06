@@ -1,4 +1,17 @@
 {
+  "GNU Octave": {
+    "repositories": [
+      {
+        "label": "Official GitHub repositories",
+        "url": "https://github.com/gnu-octave",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-04"
+      }
+    ],
+    "organizationProfile": "https://github.com/gnu-octave",
+    "source": "manual"
+  },
   "Classical Language Toolkit": {
     "repositories": [
       {
