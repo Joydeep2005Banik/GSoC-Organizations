@@ -671,7 +671,7 @@
     "organizationProfile": "https://gitlab.dune-project.org/core",
     "source": "manual"
   },
-    "The Apache Software Foundation": {
+  "The Apache Software Foundation": {
     "repositories": [
       {
         "label": "Official repositories",
