@@ -788,6 +788,325 @@
     "organizationProfile": "https://github.com/llvm",
     "source": "manual"
   },
+  "TensorFlow": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/tensorflow",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      },
+      {
+        "label": "Core framework source",
+        "url": "https://github.com/tensorflow/tensorflow",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tensorflow",
+    "source": "manual"
+  },
+  "Electron": {
+    "repositories": [
+      {
+        "label": "Electron source repository",
+        "url": "https://github.com/electron/electron",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/electron",
+    "source": "manual"
+  },
+  "Apache DataFusion": {
+    "repositories": [
+      {
+        "label": "Apache DataFusion source repository",
+        "url": "https://github.com/apache/datafusion",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/apache",
+    "source": "manual"
+  },
+  "Nightwatch.js": {
+    "repositories": [
+      {
+        "label": "Nightwatch.js source repository",
+        "url": "https://github.com/nightwatchjs/nightwatch",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/nightwatchjs",
+    "source": "manual"
+  },
+  "mypy": {
+    "repositories": [
+      {
+        "label": "mypy source repository",
+        "url": "https://github.com/python/mypy",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/python",
+    "source": "manual"
+  },
+  "webpack": {
+    "repositories": [
+      {
+        "label": "webpack source repository",
+        "url": "https://github.com/webpack/webpack",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/webpack",
+    "source": "manual"
+  },
+  "OpenRefine": {
+    "repositories": [
+      {
+        "label": "OpenRefine source repository",
+        "url": "https://github.com/OpenRefine/OpenRefine",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenRefine",
+    "source": "manual"
+  },
+  "mlpack": {
+    "repositories": [
+      {
+        "label": "mlpack source repository",
+        "url": "https://github.com/mlpack/mlpack",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mlpack",
+    "source": "manual"
+  },
+  "Halide": {
+    "repositories": [
+      {
+        "label": "Halide source repository",
+        "url": "https://github.com/halide/Halide",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/halide",
+    "source": "manual"
+  },
+  "gVisor": {
+    "repositories": [
+      {
+        "label": "gVisor source repository",
+        "url": "https://github.com/gvisor/gvisor",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/gvisor",
+    "source": "manual"
+  },
+  "Homebrew": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/Homebrew",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/Homebrew",
+    "source": "manual"
+  },
+  "Typelevel": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/typelevel",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/typelevel",
+    "source": "manual"
+  },
+  "Netty": {
+    "repositories": [
+      {
+        "label": "Netty source repository",
+        "url": "https://github.com/netty/netty",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/netty",
+    "source": "manual"
+  },
+  "PowerDNS": {
+    "repositories": [
+      {
+        "label": "PowerDNS source repository",
+        "url": "https://github.com/PowerDNS/pdns",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/PowerDNS",
+    "source": "manual"
+  },
+  "JGraphT": {
+    "repositories": [
+      {
+        "label": "JGraphT source repository",
+        "url": "https://github.com/jgrapht/jgrapht",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/jgrapht",
+    "source": "manual"
+  },
+  "PMD": {
+    "repositories": [
+      {
+        "label": "PMD source repository",
+        "url": "https://github.com/pmd/pmd",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/pmd",
+    "source": "manual"
+  },
+  "Tarantool": {
+    "repositories": [
+      {
+        "label": "Tarantool source repository",
+        "url": "https://github.com/tarantool/tarantool",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tarantool",
+    "source": "manual"
+  },
+  "GraphQL Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/graphql",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/graphql",
+    "source": "manual"
+  },
+  "SeaQL": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/SeaQL",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/SeaQL",
+    "source": "manual"
+  },
+  "Open Food Facts": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/openfoodfacts",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/openfoodfacts",
+    "source": "manual"
+  },
+  "FRRouting": {
+    "repositories": [
+      {
+        "label": "FRRouting source repository",
+        "url": "https://github.com/FRRouting/frr",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/FRRouting",
+    "source": "manual"
+  },
+  "Casbin": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/casbin",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/casbin",
+    "source": "manual"
+  },
+  "Arduino": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/arduino",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/arduino",
+    "source": "manual"
+  },
+  "Tokio": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/tokio-rs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tokio-rs",
+    "source": "manual"
+  },
   "AOSSIE - The Australian National University's Open-Source Software Innovation and Education": {
     "repositories": [
       {
