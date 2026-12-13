@@ -4,7 +4,9 @@ import {
   type FilterOption as Option,
   type FilterOptionSort as OptionSort,
 } from '../lib/filter-options';
+import type { TaxonomyHubKind } from '../lib/hubs';
 import type { FilterState } from '../types';
+import { TaxonomyLabel, taxonomyPresentation } from './OrganizationTaxonomy';
 
 type Props = {
   state: FilterState;
@@ -27,17 +29,21 @@ function toggle<T>(values: T[], value: T): T[] {
 }
 
 const filterIcons = {
-  filters: <path d="M3 4h18l-7 8v7l-4 2v-9L3 4Z" />,
-  quick: <path d="m13 2-10 12h9l-1 8 10-12h-9l1-8Z" />,
-  year: (
+  filters: (
+    <path d="M4 4h16a1 1 0 0 1 .8 1.6L14 14v5l-4 2v-7L3.2 5.6A1 1 0 0 1 4 4Z" />
+  ),
+  quick: (
     <>
-      <rect x="4" y="5" width="16" height="16" rx="2" />
-      <path d="M8 3v4m8-4v4M4 11h16" />
+      <path d="m10 4 1.8 5.2L17 11l-5.2 1.8L10 18l-1.8-5.2L3 11l5.2-1.8L10 4Z" />
+      <path d="M19 3v4m-2-2h4m-3 11v4m-2-2h4" />
     </>
   ),
-  categories: <path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" />,
-  technologies: <path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" />,
-  topics: <path d="M10 3 8 21M16 3l-2 18M4 9h17M3 15h17" />,
+  year: (
+    <>
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M7 3v4m10-4v4M3 10h18m-13 4h1m6 0h1m-8 3h1m6 0h1" />
+    </>
+  ),
 };
 
 function FilterIcon({ name }: { name: keyof typeof filterIcons }) {
@@ -54,16 +60,14 @@ function FilterIcon({ name }: { name: keyof typeof filterIcons }) {
 }
 
 function FilterGroup({
-  title,
-  icon,
+  kind,
   values,
   options,
   onToggle,
   onReset,
   sortBy = 'frequency',
 }: {
-  title: string;
-  icon: keyof typeof filterIcons;
+  kind: TaxonomyHubKind;
   values: string[];
   options: Option[];
   onToggle: (value: string) => void;
@@ -72,7 +76,8 @@ function FilterGroup({
 }) {
   const [query, setQuery] = useState('');
   const [expanded, setExpanded] = useState(false);
-  const headingId = `filter-${title.replaceAll(' ', '-').toLowerCase()}`;
+  const { title, badgeClass } = taxonomyPresentation[kind];
+  const headingId = `filter-${kind}`;
 
   const matchingOptions = useMemo(
     () => filterAndSortOptions(options, query, sortBy),
@@ -89,8 +94,7 @@ function FilterGroup({
     <section className="filter-group" aria-labelledby={headingId}>
       <div className="filter-heading">
         <h3 id={headingId}>
-          <FilterIcon name={icon} />
-          {title}
+          <TaxonomyLabel kind={kind} />
           {values.length > 0 && (
             <span className="filter-selected-count">{values.length}</span>
           )}
@@ -119,14 +123,16 @@ function FilterGroup({
 
       <div className="filter-options">
         {visibleOptions.map((option) => (
-          <label className="check-row" key={option.value}>
+          <label className="check-row taxonomy-option" key={option.value}>
             <input
               type="checkbox"
               aria-label={option.value}
               checked={values.includes(option.value)}
               onChange={() => onToggle(option.value)}
             />
-            <span title={option.value}>{option.value}</span>
+            <span className={badgeClass} title={option.value}>
+              {option.value}
+            </span>
             <small>{option.count.toLocaleString()}</small>
           </label>
         ))}
@@ -274,8 +280,7 @@ export default function FilterSidebar({
       </section>
 
       <FilterGroup
-        title="Categories"
-        icon="categories"
+        kind="category"
         values={state.categories}
         options={options.categories}
         sortBy="name"
@@ -285,8 +290,7 @@ export default function FilterSidebar({
         onReset={() => onChange({ ...state, categories: [] })}
       />
       <FilterGroup
-        title="Technologies"
-        icon="technologies"
+        kind="technology"
         values={state.technologies}
         options={options.technologies}
         onToggle={(value) =>
@@ -298,8 +302,7 @@ export default function FilterSidebar({
         onReset={() => onChange({ ...state, technologies: [] })}
       />
       <FilterGroup
-        title="Topics"
-        icon="topics"
+        kind="topic"
         values={state.topics}
         options={options.topics}
         onToggle={(value) =>
